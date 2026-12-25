@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0A1210">
+<title>Kapesní terminál</title>
+<style>
+:root{color-scheme:dark; --bg:#0A1210; --surface:#101D19; --line:#243A34; --ink:#E6F1EC; --muted:#93A8A0; --accent:#6FE0B1; --accent-ink:#06251B;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:16px;line-height:1.55}
+.wrap{max-width:640px;margin:0 auto;padding:2rem max(16px,env(safe-area-inset-left,0px)) 2.5rem max(16px,env(safe-area-inset-right,0px))}
+.eyebrow{font-family:ui-monospace,Consolas,monospace;font-size:.72rem;font-weight:700;letter-spacing:.13em;color:var(--accent);text-transform:uppercase}
+h1{font-size:clamp(1.8rem,5vw,2.5rem);line-height:1.1;letter-spacing:-.02em;margin:.4rem 0 0}
+.lede{margin-top:.6rem;color:var(--muted)}
+.btn{display:inline-block;margin-top:1.4rem;background:var(--accent);color:var(--accent-ink);font-weight:700;text-decoration:none;padding:.85rem 1.3rem;border-radius:12px;font-size:1.02rem}
+.btn:hover{filter:brightness(1.07)}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:1.1rem 1.2rem;margin-top:1.5rem}
+.box h2{font-size:1.05rem;margin:0 0 .5rem}
+.box ol{margin:0;padding-left:1.25rem}
+.box li{margin:.4rem 0}
+code{font-family:ui-monospace,Consolas,monospace;font-size:.88em;background:#0C1714;border:1px solid var(--line);padding:.08em .35em;border-radius:5px}
+.note{margin-top:1.1rem;font-size:.85rem;color:var(--muted)}
+a.back{display:inline-block;margin-top:1.6rem;font-family:ui-monospace,Consolas,monospace;font-size:.78rem;color:var(--accent);text-decoration:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="eyebrow">Claude Code + Venice</p>
+  <h1>Kapesní terminál</h1>
+  <p class="lede">Stáhneš, rozbalíš, otevřeš a máš v počítači AI s terminálem — můžeš jí napsat, co chceš, a ona to udělá. Funguje na Windows 10/11.</p>
+  <a class="btn" href="kapesni-terminal.zip" download>Stáhnout kapesni-terminal.zip</a>
+
+  <div class="box">
+    <h2>Jak na to</h2>
+    <ol>
+      <li>Stáhni a <strong>rozbal ZIP</strong> do libovolné složky.</li>
+      <li>Dvakrát klikni na <code>Spustit.cmd</code>. Kdyby Windows varoval, dej <em>Další informace → Přesto spustit</em>.</li>
+      <li>Při prvním spuštění na daném PC zadej <strong>přístupové heslo</strong> (klic se tím odemkne).</li>
+      <li>Hotovo — jsi v terminálu s AI a můžeš psát, co chceš.</li>
+    </ol>
+  </div>
+  <p class="note">První spuštění na novém PC stahuje Node.js (~35 MB) a Claude Code — může to pár minut trvat. Klíč je v ZIPu zašifrovaný, bez přístupového hesla je nepoužitelný.</p>
+  <a class="back" href="../">← Kapesní AI (chat v telefonu)</a>
+</div>
+</body>
+</html>
